@@ -3557,3 +3557,10 @@ html.font-cairo {
   border-color: var(--color-primary);
   box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.35);
 }
+
+/* keep the floating settings button pinned to the right corner in both directions
+   (the prebuilt stylesheet has no right-4 utility, so the button fell back to its
+   static position: flush at the inline-start edge, on top of the scroll-to-top) */
+#settings-toggle {
+  right: 1rem;
+}
